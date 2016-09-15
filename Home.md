@@ -1,12 +1,15 @@
 Welcome to the Waze tools that...!
 
-### Tools i've developed
+### ... i've developed
  * [WURM](https://www.waze.com/forum/viewtopic.php?f=819&t=182751) (iOS and Android webapp)
- * [PTRNC](https://profundos.org/waze/ptrnc/) - PT Road Name Checker/Normalizer (Tampermonkey)
- * [PTANM](https://profundos.org/waze/ptanm/) - PT AEs Ns Ms (Tampermonkey)
  * FixC - Fix Country -Automatically fix usual problems (Tampermonkey)
 
-### Tools i use as a Waze Map Editor
+
+### ... adapted to Portugal
+ * [PTRNC](https://profundos.org/waze/ptrnc/) - PT Road Name Checker/Normalizer (Tampermonkey)
+ * [PTANM](https://profundos.org/waze/ptanm/) - PT AEs Ns Ms (Tampermonkey)
+
+### ... i use as a Waze Map Editor
 * WME Tollbox (Chrome Extension)
 * WME Validator (Chrome Extension)
 * WME Roundabout Angles (Tampermonkey)
