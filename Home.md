@@ -15,8 +15,12 @@ Welcome to the Waze tools that...!
   * auto level locks segments based on their types
   * sanitise speed limit reports, converts kmh<->mph based on the WME prefs
   * add pre build messages for easy reply to reporters
-  * auto save changes after *42* seconds(\o/)
+  * auto save changes after *42* seconds(*\o/*)
 
+  * fixes one way segments that points to nowhere [WIP]
+  * enforce toll marked segments with a € in their name [WIP]
+  * enforce [P] to parking lot venues [TODO]
+  * normalise gas stations names [TODO] 
 
 ### ... adapted to Portugal
  * [PTRNC](https://profundos.org/waze/ptrnc/) - PT Road Name Checker/Normalizer (Tampermonkey)
@@ -31,12 +35,22 @@ Welcome to the Waze tools that...!
 
 ### ... i use as a Waze Map Editor
 * WME Tollbox (Chrome Extension)
+  * rich tool with a lot of utilities
 * WME Validator (Chrome Extension)
+  * visual warning of a lot of usual mistakes
 * WME Roundabout Angles (Tampermonkey)
+  * good tool to create roundabout to respect the turn (left|right) instead of exit 4th exit
 * WME Speedhelper (Tampermonkey)
+  * easy mark speeds
 * WME Edit Count Monitor (Tampermonkey)
+  * follow your daily edits, watch out the throttling monster
 * UROverview (Chrome Extension)
+  * eye candy tool
 * Map Overlays (Chrome Extension)
+  * most of the maps are outdated, with this tool you can double/triple check where the road goes
 * WME Google Maps link (Chrome Extension)
+  * quick access the same latitude and longitude in gMaps
 * WME Color Highlights (Chrome Extension)
+  * highlight users, cities and other parameters for debug and analysis
 * WME JunctionAngle (Chrome Extension)
+  * the same as the roundabout angles but for junctions
