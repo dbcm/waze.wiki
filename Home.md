@@ -14,6 +14,6 @@ Welcome to the Waze tools that...!
 * WME Edit Count Monitor (Tampermonkey)
 * UROverview (Chrome Extension)
 * Map Overlays (Chrome Extension)
-* WME Google Maps link
-* WME Color Highlights
-* WME JunctionAngle
+* WME Google Maps link (Chrome Extension)
+* WME Color Highlights (Chrome Extension)
+* WME JunctionAngle (Chrome Extension)
