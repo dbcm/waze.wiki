@@ -7,7 +7,7 @@ Welcome to the Waze tools that...!
 
  * FixC - Fix Country - Automatically fix usual problems (Tampermonkey) [WIP, soon™]
 
-   New (and old!?) Waze editors forget some simple actions, this tool corrects them though magic
+   New (and old!?) Waze editors forget some simple actions, this tool corrects them through magic
   * add default speed limits based on the road type
   * simplifies Rua and Avenida (base concept to assimilate PTRNC)
   * force unnamed segments with that type
